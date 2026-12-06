@@ -1,0 +1,28 @@
+# Installed packages & native compilation cache
+/elpa/
+/eln-cache/
+/straight/
+/elpaca/
+
+# Backups, auto-saves, lockfiles, and runtime state
+/var/
+/auto-save-list/
+/transient/
+/tree-sitter/
+/.cache/
+/lsp/
+
+# History, bookmarks, and desktop session files
+history
+places
+recentf
+bookmarks
+*.elc
+*~
+\#*\#
+.\#*
+
+# Keep custom.el ignored if you don't want M-x customize noise in Git
+custom.el
+
+
