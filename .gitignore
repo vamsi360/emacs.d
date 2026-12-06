@@ -26,3 +26,7 @@ bookmarks
 custom.el
 
 
+
+# Eshell & TRAMP runtime state
+/eshell/
+tramp
