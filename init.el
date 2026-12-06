@@ -13,6 +13,7 @@
 (require 'init-core)
 (require 'init-ui)
 (require 'init-completion)
+(require 'init-git)
 (require 'init-treesit)
 (require 'init-lsp)
 
