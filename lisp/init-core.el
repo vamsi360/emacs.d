@@ -1,4 +1,3 @@
-
 ;;; init-core.el --- Package repos, GC, and environment -*- lexical-binding: t; -*-
 
 (require 'package)
@@ -25,7 +24,7 @@
 (setq read-process-output-max (* 4 1024 1024))
 
 ;; Garbage Collector Magic Hack
-(use-package gcmh
+(use-package /gcmh
   :demand t
   :custom
   (gcmh-high-cons-threshold (* 128 1024 1024)) ; 128 MB

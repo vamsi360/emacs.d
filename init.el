@@ -1,4 +1,4 @@
-;;; init.el --- Main modular entry point
+;;; init.el --- Main modular entry point -*- lexical-binding: t; -*-
 ;;; Commentary:
 
 ;;; Code:
@@ -16,6 +16,7 @@
 (require 'init-git)
 (require 'init-treesit)
 (require 'init-lsp)
+(require 'init-ai)
 
 ;; Load language modules
 (require 'lang-java)
